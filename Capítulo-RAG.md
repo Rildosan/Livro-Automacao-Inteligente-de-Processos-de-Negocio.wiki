@@ -1,7 +1,7 @@
 Exemplo de Workflow com n8n, RAG, IA, Agentes e Supabase Vector Store  
 
-Primeiro vamos apresentar o script em SQL (deverá ser utilizado no SQL Editor) no Supabase.
-**- Requer conta gratuita ou paga válida no Supabase**
+Primeiro vamos apresentar o script em SQL (deverá ser utilizado no SQL Editor) no Supabase.<BR>
+**- Requer conta gratuita ou paga válida no Supabase**<BR>
 
 1 - Script de criação da **tabela** para armazenar documentos (Exemplo: PDF)<BR>
 <I>create extension vector;<BR>
