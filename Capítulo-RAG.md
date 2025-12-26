@@ -1,6 +1,6 @@
 Exemplo de Workflow com n8n, RAG, IA, Agentes e Supabase Vector Store  
 
-Primeiro vamos apresentar o script em SQL (deverá ser utilizado no SQL Editor) no Supabase.<BR>
+Primeiro vamos apresentar os scripts em SQL (deverá ser utilizado no SQL Editor) no Supabase.<BR>
 **- Requer conta gratuita ou paga válida no Supabase**<BR>
 
 1 - Script de criação da **tabela** para armazenar documentos (Exemplo: PDF)<BR>
@@ -12,7 +12,7 @@ create table documents (<BR>
   metadata jsonb, -- corresponds to Document.metadata<BR>
   embedding vector(1536) -- 1536 works for OpenAI embeddings, change if needed<BR>
 );</I><BR>
-<BR><BR>
+<BR>
 2 -  Script de criação da **Função** de consulta para a tabela que armazena documentos<BR>
 <I>-- Create a function to search for documents<BR>
 create function match_documents (<BR>
