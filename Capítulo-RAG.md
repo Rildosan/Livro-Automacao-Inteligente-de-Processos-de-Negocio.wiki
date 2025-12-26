@@ -42,3 +42,10 @@ begin<BR>
 end;<BR>
 $$;</I><BR>
 <BR>
+
+
+Arquivo JSON contendo o código do Workflow Exemplo de RAG 
+- [text]Download RAG (url)https://drive.google.com/file/d/1wzDn1MYMpscxVDJdRHdMjbVnRO05icvc/view?usp=drive_link
+
+
+
