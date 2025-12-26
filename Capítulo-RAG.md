@@ -43,6 +43,9 @@ end;<BR>
 $$;</I><BR>
 <BR>
 
+**Workflow no n8n**
+![alt](url)https://drive.google.com/file/d/1aEz2oMuDaPZ-jMMSoYyH6yx_Ki_g7UmA/view?usp=drive_link
+
 
 Arquivo JSON contendo o código do Workflow Exemplo de RAG 
 - [text]Download RAG (url)https://drive.google.com/file/d/1wzDn1MYMpscxVDJdRHdMjbVnRO05icvc/view?usp=drive_link
