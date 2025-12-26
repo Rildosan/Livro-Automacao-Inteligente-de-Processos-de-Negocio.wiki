@@ -45,6 +45,7 @@ $$;</I><BR>
 
 **Workflow no n8n**
 ![alt](url)https://drive.google.com/file/d/1aEz2oMuDaPZ-jMMSoYyH6yx_Ki_g7UmA/view?usp=drive_link
+<img width="1129" height="538" alt="image" src="https://github.com/user-attachments/assets/8481040a-5452-4404-861a-bfe241c408b0" />
 
 
 Arquivo JSON contendo o código do Workflow Exemplo de RAG 
