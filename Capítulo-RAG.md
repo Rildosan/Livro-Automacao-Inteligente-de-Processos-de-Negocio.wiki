@@ -13,31 +13,32 @@ create table documents (<BR>
   embedding vector(1536) -- 1536 works for OpenAI embeddings, change if needed<BR>
 );</I><BR>
 <BR><BR>
-2 -  Script de criação da **Função** de consulta para a tabela que armazena documentos
--- Create a function to search for documents
-create function match_documents (
-  query_embedding vector(1536),
-  match_count int default null,
-  filter jsonb DEFAULT '{}'
-) returns table (
-  id bigint,
-  content text,
-  metadata jsonb,
-  similarity float
-)
-language plpgsql
-as $$
-#variable_conflict use_column
-begin
-  return query
-  select
-    id,
-    content,
-    metadata,
-    1 - (documents.embedding <=> query_embedding) as similarity
-  from documents
-  where metadata @> filter
-  order by documents.embedding <=> query_embedding
-  limit match_count;
-end;
-$$;
+2 -  Script de criação da **Função** de consulta para a tabela que armazena documentos<BR>
+<I>-- Create a function to search for documents<BR>
+create function match_documents (<BR>
+  query_embedding vector(1536),<BR>
+  match_count int default null,<BR>
+  filter jsonb DEFAULT '{}'<BR>
+) returns table (<BR>
+  id bigint,<BR>
+  content text,<BR>
+  metadata jsonb,<BR>
+  similarity float<BR>
+)<BR>
+language plpgsql<BR>
+as $$<BR>
+#variable_conflict use_column<BR>
+begin<BR>
+  return query<BR>
+  select<BR>
+    id,<BR>
+    content,<BR>
+    metadata,<BR>
+    1 - (documents.embedding <=> query_embedding) as similarity<BR>
+  from documents<BR>
+  where metadata @> filter<BR>
+  order by documents.embedding <=> query_embedding<BR>
+  limit match_count;<BR>
+end;<BR>
+$$;</I><BR>
+<BR>
