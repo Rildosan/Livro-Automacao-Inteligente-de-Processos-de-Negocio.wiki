@@ -13,7 +13,19 @@ create table documents (<BR>
   embedding vector(1536) -- 1536 works for OpenAI embeddings, change if needed<BR>
 );</I><BR>
 <BR>
-2 -  Script de criação da **Função** de consulta para a tabela que armazena documentos<BR>
+**Script para a criação dos índices**:<BR>
+1. Criação do índice HNSW (Recomendado para melhor performance de busca)<BR>
+O operador 'vector_cosine_ops' é usado para Similaridade de Cosseno, que é o padrão para embeddings da OpenAI.<BR>
+<BR>
+<I>CREATE INDEX ON documents USING hnsw (embedding vector_cosine_ops)<BR>
+WITH (m = 16, ef_construction = 64);</I><BR>
+<BR>
+2. (Opcional) Criação de um índice GIN para a coluna de metadados<BR>
+Isso permite que você filtre por metadados (ex: buscar apenas documentos de um autor) de forma instantânea antes ou durante a busca vetorial.<BR>
+<BR>
+<I>CREATE INDEX ON documents USING gin (metadata);</I><BR>
+<BR>
+3 -  Script de criação da **Função** de consulta para a tabela que armazena documentos<BR>
 <I>-- Create a function to search for documents<BR>
 create function match_documents (<BR>
   query_embedding vector(1536),<BR>
