@@ -3,7 +3,7 @@ Exemplo de Workflow com n8n, RAG, IA, Agentes e Supabase Vector Store
 Primeiro vamos apresentar os scripts em SQL (deverá ser utilizado no SQL Editor) no Supabase.<BR>
 **- Requer conta gratuita ou paga válida no Supabase**<BR>
 
-1 - Script de criação da **tabela** para armazenar documentos (Exemplo: PDF)<BR>
+<B>1 - Script de criação da **tabela** para armazenar documentos (Exemplo: PDF)</B><BR>
 <I>create extension vector;<BR>
 -- Create a table to store your documents<BR>
 create table documents (<BR>
@@ -16,7 +16,6 @@ create table documents (<BR>
 **Script para a criação dos índices**:<BR>
 1. Criação do índice HNSW (Recomendado para melhor performance de busca)<BR>
 O operador 'vector_cosine_ops' é usado para Similaridade de Cosseno, que é o padrão para embeddings da OpenAI.<BR>
-<BR>
 <I>CREATE INDEX ON documents USING hnsw (embedding vector_cosine_ops)<BR>
 WITH (m = 16, ef_construction = 64);</I><BR>
 <BR>
