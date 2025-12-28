@@ -25,7 +25,7 @@ Isso permite que você filtre por metadados (ex: buscar apenas documentos de um 
 <BR>
 <I>CREATE INDEX ON documents USING gin (metadata);</I><BR>
 <BR>
-**3 - Script de criação da **Função** de consulta para a tabela que armazena documentos<BR>**
+**3 - Script de criação da Função de consulta para a tabela que armazena documentos<BR>**
 <I>-- Create a function to search for documents<BR>
 create function match_documents (<BR>
   query_embedding vector(1536),<BR>
