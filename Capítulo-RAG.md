@@ -20,12 +20,12 @@ O operador 'vector_cosine_ops' é usado para Similaridade de Cosseno, que é o p
 <I>CREATE INDEX ON documents USING hnsw (embedding vector_cosine_ops)<BR>
 WITH (m = 16, ef_construction = 64);</I><BR>
 <BR>
-<D>2. (Opcional) Criação de um índice GIN para a coluna de metadados<BR></D>
+<B>2. (Opcional) Criação de um índice GIN para a coluna de metadados<BR></B>
 Isso permite que você filtre por metadados (ex: buscar apenas documentos de um autor) de forma instantânea antes ou durante a busca vetorial.<BR>
 <BR>
 <I>CREATE INDEX ON documents USING gin (metadata);</I><BR>
 <BR>
-<D>3 - Script de criação da Função de consulta para a tabela que armazena documentos<BR></D>
+<B>3 - Script de criação da Função de consulta para a tabela que armazena documentos<BR></B>
 <I>-- Create a function to search for documents<BR>
 create function match_documents (<BR>
   query_embedding vector(1536),<BR>
