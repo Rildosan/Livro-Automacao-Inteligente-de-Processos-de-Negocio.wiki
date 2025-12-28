@@ -16,6 +16,7 @@ create table documents (<BR>
 **Script para a criação dos índices**:<BR>
 1. Criação do índice HNSW (Recomendado para melhor performance de busca)<BR>
 O operador 'vector_cosine_ops' é usado para Similaridade de Cosseno, que é o padrão para embeddings da OpenAI.<BR>
+<BR>
 <I>CREATE INDEX ON documents USING hnsw (embedding vector_cosine_ops)<BR>
 WITH (m = 16, ef_construction = 64);</I><BR>
 <BR>
