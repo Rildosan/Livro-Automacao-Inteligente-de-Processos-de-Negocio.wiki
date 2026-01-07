@@ -8,4 +8,6 @@ Desenho do workflow com comentários, as instruções para configurar cada node 
 
 
 
-Clique [Aqui](https://drive.google.com/file/d/1kMc3OwVzkha3q5KqyUUPnBUKLpbMe-UT/view?usp=sharing) e faça download do código do Workflow 
+Clique [Aqui](https://drive.google.com/file/d/1kMc3OwVzkha3q5KqyUUPnBUKLpbMe-UT/view?usp=sharing) e faça download do código do Workflow.<BR>
+Na Plataforma n8n, crie um novo workflow, na barra de menu, no lado direito superior nos "..." clique no menu e selecione a opção 
+<B>Import from file...</B>, siga os passos, faça os ajustes e configurações e pronto!
