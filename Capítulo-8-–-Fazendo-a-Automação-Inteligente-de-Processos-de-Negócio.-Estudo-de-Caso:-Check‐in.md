@@ -9,3 +9,5 @@ Diante desse cenário, a gestão do hotel decidiu priorizar a automação inteli
 Reforçamos que projetos de automação devem ser tratados como **projetos estruturados**, começando pelo entendimento profundo do processo atual (AS-IS), análise de dados, documentação existente, expectativas das partes interessadas e alinhamento estratégico. Como ponto de partida, destaca-se a elaboração do **Business Story**, documento que sintetiza o contexto do negócio e assegura que a automação esteja alinhada aos objetivos estratégicos da organização.
 
 
+
+
