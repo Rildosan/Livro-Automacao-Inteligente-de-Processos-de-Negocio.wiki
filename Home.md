@@ -1,6 +1,7 @@
-## Bem vida a wiki do Livro Automação Inteligente de Processos de Negócio
+## Bem vindo a wiki do Livro Automação Inteligente de Processos de Negócio.
 
-Aqui você encontrará todo o código que explanado no livro por capítulos.
+Aqui você encontrará todo os diagramas de processos de negócio e os workflows
+para a Plataforma n8n. Todo o conteúdo está organizado por por capítulos.
 
 **Índice**
 Capitulo 1 - Introdução a Automação Inteligente de Processos de Negócio
