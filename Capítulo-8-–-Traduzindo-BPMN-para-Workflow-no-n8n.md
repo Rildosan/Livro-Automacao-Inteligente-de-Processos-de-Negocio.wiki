@@ -12,14 +12,14 @@ Processo: Primeira Resposta a Clientes<BR>
 <img width="886" height="283" alt="image" src="https://github.com/user-attachments/assets/e77815fa-256b-4cb8-89c4-9e70abf2c635" />
 <BR>
 Faça download:
-<a href="https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing">Diagrama de Processos de Negócio/>
+<a href="https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing"> Diagrama de Processos de Negócio </a>
 <BR>
 <BR>
 Workflow Primeira Resposta na Plataforma n8n<BR>
 <img width="890" height="343" alt="image" src="https://github.com/user-attachments/assets/189db824-ea10-412b-b4c0-28a647e4d423" />
 <BR>
 Faça download:
-<a href="https://drive.google.com/file/d/16O7K4i-iS7odx8kKS46M5GpkqoOnILef/view?usp=sharing">Workflow Primeira Resposta />
+<a href="https://drive.google.com/file/d/16O7K4i-iS7odx8kKS46M5GpkqoOnILef/view?usp=sharing"> Workflow Primeira Resposta </a>
 
 
 
