@@ -10,9 +10,7 @@ Processos de Negócio - Diagramas<BR>
 Processo: Primeira Resposta a Clientes<BR>
 
 <img width="886" height="283" alt="image" src="https://github.com/user-attachments/assets/e77815fa-256b-4cb8-89c4-9e70abf2c635" />
-
+<BR>
 Download do Diagrama:
-https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing
-
-<a href="[/images/myw3schoolsimage.jpg](https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing)" Download do Diagrama>
+<a href="https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing" Download do Diagrama>
 
