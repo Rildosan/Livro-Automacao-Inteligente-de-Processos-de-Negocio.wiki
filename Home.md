@@ -31,9 +31,6 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 - Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio <br>
 - Capítulo 15 – Governança e Segurança na Automação Inteligente de Processos de Negócio <br>
 - Capítulo 16 – RAG – Estudo de Caso <br>
+[Capitulo 999 - RAG (Retrieval-Augmented Generation – Geração Aumentada por Recuperação) (url)](https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-RAG)
 - Capítulo 17 - MCP (Nodes para integração com MCP) <br>
 
-
-
-
-[Capitulo 999 - RAG (Retrieval-Augmented Generation – Geração Aumentada por Recuperação) (url)](https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-RAG)
