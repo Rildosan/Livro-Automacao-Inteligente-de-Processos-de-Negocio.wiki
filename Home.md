@@ -22,7 +22,17 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 - Capítulo 9  – Explorando a plataforma n8n: Meu primeiro Agente de IA (- Agentes de IA. Chat Model, Memória e Tools)<br>
 - Capítulo 10 - Explorando a Plataforma n8n Trabalhando com Dados, Expressões e JSON v3.<br> 
 <br>
-(stop here)
+<B>Parte 4 - Praticando a Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B><br> 
+- Capítulo 11 – Estudo de Caso: Fazendo a Automação Inteligente de Processos de Negócio<br>
+- Capítulo 12 – Não deixe órfão sua Automação<br>
+- Capítulo 13 – Estudo de Caso: IA e Interação Humana (Human the Loop)<br>
+<br>
+<B>Parte 5 – Aspectos Avançados na Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B> <br>
+- Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio <br>
+- Capítulo 15 – Governança e Segurança na Automação Inteligente de Processos de Negócio <br>
+- Capítulo 16 – RAG – Estudo de Caso <br>
+- Capítulo 17 - MCP (Nodes para integração com MCP) <br>
+
 
 
 
