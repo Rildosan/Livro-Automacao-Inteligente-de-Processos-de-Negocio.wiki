@@ -5,7 +5,7 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 <br>
 **Índice**
 <br>
-**Parte 1 - Introdução a Automação Inteligente de Processos de Negócio com n8n, IA Generativa e Agentes**
+**Parte 1 - Introdução a Automação Inteligente de Processos de Negócio com n8n, IA Generativa e Agentes**<br>
 - Capítulo 1 - BPM e Automação de Processos de Negócio<br>
 - Capítulo 2 - IA Generativa, Engenharia de Prompts e Agentes de IA<br>
 - Capítulo 3 - IA: Estratégia de IA, práticas de governança e gestão <br>
