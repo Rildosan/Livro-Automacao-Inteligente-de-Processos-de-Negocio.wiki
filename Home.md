@@ -2,10 +2,10 @@
 <br>
 Aqui você encontrará todo os diagramas de processos de negócio e os workflows
 para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capítulos.
-
+<br>
 **Índice**
-
-**Parte 1 - Introdução a Automação Inteligente de Processos de Negócio com n8n, IA Generativa e Agentes<br>**
+<br>
+**Parte 1 - Introdução a Automação Inteligente de Processos de Negócio com n8n, IA Generativa e Agentes**
 - Capítulo 1 - BPM e Automação de Processos de Negócio<br>
 - Capítulo 2 - IA Generativa, Engenharia de Prompts e Agentes de IA<br>
 - Capítulo 3 - IA: Estratégia de IA, práticas de governança e gestão <br>
@@ -24,6 +24,5 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 (stop here)
 
 
-Capitulo 1 - Introdução a Automação Inteligente de Processos de Negócio
 
 [Capitulo 999 - RAG (Retrieval-Augmented Generation – Geração Aumentada por Recuperação) (url)](https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-RAG)
