@@ -1,6 +1,6 @@
 ## Bem vindo a wiki do Livro Automação Inteligente de Processos de Negócio.
 <br>
-Aqui você encontrará todo os diagramas de processos de negócio e os workflows
+Aqui você encontrará todos os diagramas de processos de negócio e os workflows
 para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capítulos.<br>
 <br>
 <B>Índice</B>
