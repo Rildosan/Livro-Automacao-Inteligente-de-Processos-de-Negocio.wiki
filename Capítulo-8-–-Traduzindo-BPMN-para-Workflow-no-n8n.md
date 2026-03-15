@@ -9,7 +9,7 @@ Nesse contexto, o capítulo demonstra que vários elementos da BPMN podem ser tr
 Como síntese, o estudo de caso apresentado no capítulo reforça que a automação inteligente deve partir de um processo previamente definido, diagramado e documentado. A BPMN fornece a estrutura lógica e a visão de governança; a n8n transforma essa estrutura em automação executável, consistente e rastreável. O resultado é um entendimento mais claro de como desenvolver workflows alinhados à lógica do negócio, preservando a integridade do processo e ampliando sua capacidade de execução. 
 
 
-<b>Processos de Negócio - Diagramas</b><BR>
+<b>Processo de Negócio - Diagramas</b><BR>
 Processo: Primeira Resposta a Clientes<BR>
 
 <img width="886" height="283" alt="image" src="https://github.com/user-attachments/assets/e77815fa-256b-4cb8-89c4-9e70abf2c635" />
