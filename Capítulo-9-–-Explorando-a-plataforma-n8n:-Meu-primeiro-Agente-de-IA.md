@@ -9,5 +9,12 @@ Na parte final, o capítulo reforça a importância da memória no funcionamento
 <br>
 <b>Processo de Negócio - Diagrama</b>
 Processo: Chat - Primeiro Agente de IA
-<img width="419" height="127" alt="image" src="https://github.com/user-attachments/assets/60caec33-9dc8-4202-94da-5e8f60c0e8c7" />
+<img width="886" height="570" alt="image" src="https://github.com/user-attachments/assets/60caec33-9dc8-4202-94da-5e8f60c0e8c7" />
+
+Faça download:
+<a href="https://drive.google.com/file/d/1H-Ytt8Arngxf-H6ijOYIT_PmLCspUfY8/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<BR>
+
+https://drive.google.com/file/d/1H-Ytt8Arngxf-H6ijOYIT_PmLCspUfY8/view?usp=sharing
+
 
