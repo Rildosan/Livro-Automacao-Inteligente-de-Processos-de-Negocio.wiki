@@ -2,11 +2,14 @@
 <B>Capítulo 8 - Traduzindo Processos de Negócio para Workflows na n8n</B><BR>
 
 Resumo:<BR>
-Para quem está dando os primeiros passos na Jornada de Aprendizado de Automação de Processos Inteligente com a Plataforma n8n, entender como fazer a tradução dos processos de negócio e seus diagramas em workflows automatizados, à primeira vista parece ser bastante complicado, mas não é...
-Na BPM, processos de negócio tem como objetivo gerar valor para as pessoas, a automação inteligente habilita e potencializa a geração desse valor. 
-Nesse capítulo apresentamos um pequeno guia para simplificar e facilitar essa tradução, ou seja, aprender como desenvolver workflows de automação inteligente a partir de processos de negócio.
+A tradução de processos de negócio para workflows na plataforma n8n deve ser entendida como uma correspondência funcional entre duas perspectivas complementares. A BPMN atua na modelagem formal do processo, oferecendo clareza sobre eventos, atividades, decisões e responsabilidades; a n8n, por sua vez, materializa essa lógica em fluxos executáveis, integrando sistemas, tratando dados e automatizando decisões operacionais. Assim, não se trata de substituir a BPMN pela n8n, mas de conectar a visão estruturada do processo à sua execução prática.  
 
-Processos de Negócio - Diagramas<BR>
+Nesse contexto, o capítulo demonstra que vários elementos da BPMN podem ser traduzidos para componentes da n8n, como Start Event para Trigger, Activity para Node, Sequence Flow para conexões, Gateway para IF, Switch ou Merge, e Subprocess para Execute Workflow. Entretanto, essa equivalência não é literal nem semântica em sentido estrito, pois a BPMN possui maior formalismo, enquanto a n8n adota uma abordagem mais pragmática e orientada à execução. Por isso, alguns elementos da BPMN, como Pools e Lanes, não têm correspondência direta na n8n, ao passo que conceitos técnicos da n8n, como credenciais, pertencem ao campo da implementação e não da modelagem.  
+
+Como síntese, o estudo de caso apresentado no capítulo reforça que a automação inteligente deve partir de um processo previamente definido, diagramado e documentado. A BPMN fornece a estrutura lógica e a visão de governança; a n8n transforma essa estrutura em automação executável, consistente e rastreável. O resultado é um entendimento mais claro de como desenvolver workflows alinhados à lógica do negócio, preservando a integridade do processo e ampliando sua capacidade de execução. 
+
+
+<b>Processos de Negócio - Diagramas</b><BR>
 Processo: Primeira Resposta a Clientes<BR>
 
 <img width="886" height="283" alt="image" src="https://github.com/user-attachments/assets/e77815fa-256b-4cb8-89c4-9e70abf2c635" />
@@ -15,7 +18,7 @@ Faça download:
 <a href="https://drive.google.com/file/d/15VuXr-GwPBLwjgyfV8xiJSzSp_nVHMO5/view?usp=sharing"> Diagrama de Processos de Negócio </a>
 <BR>
 <BR>
-Workflow Primeira Resposta na Plataforma n8n<BR>
+<b>Workflow Primeira Resposta na Plataforma n8n</b><BR>
 <img width="890" height="343" alt="image" src="https://github.com/user-attachments/assets/189db824-ea10-412b-b4c0-28a647e4d423" />
 <BR>
 Faça download:
