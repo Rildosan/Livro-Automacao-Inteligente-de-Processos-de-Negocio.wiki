@@ -1,7 +1,7 @@
 <B>Parte 3: Plataformas de Automação de Processos de Negócio<B><BR>
 <B>Capítulo 8 - Traduzindo Processos de Negócio para Workflows na n8n</B><BR>
 
-Resumo:<BR>
+<b>Resumo:</b><BR>
 A tradução de processos de negócio para workflows na plataforma n8n deve ser entendida como uma correspondência funcional entre duas perspectivas complementares. A BPMN atua na modelagem formal do processo, oferecendo clareza sobre eventos, atividades, decisões e responsabilidades; a n8n, por sua vez, materializa essa lógica em fluxos executáveis, integrando sistemas, tratando dados e automatizando decisões operacionais. Assim, não se trata de substituir a BPMN pela n8n, mas de conectar a visão estruturada do processo à sua execução prática.  
 
 Nesse contexto, o capítulo demonstra que vários elementos da BPMN podem ser traduzidos para componentes da n8n, como Start Event para Trigger, Activity para Node, Sequence Flow para conexões, Gateway para IF, Switch ou Merge, e Subprocess para Execute Workflow. Entretanto, essa equivalência não é literal nem semântica em sentido estrito, pois a BPMN possui maior formalismo, enquanto a n8n adota uma abordagem mais pragmática e orientada à execução. Por isso, alguns elementos da BPMN, como Pools e Lanes, não têm correspondência direta na n8n, ao passo que conceitos técnicos da n8n, como credenciais, pertencem ao campo da implementação e não da modelagem.  
