@@ -15,6 +15,11 @@ Faça download:
 <a href="https://drive.google.com/file/d/1H-Ytt8Arngxf-H6ijOYIT_PmLCspUfY8/view?usp=sharing"> Diagrama de Processos de Negócio </a>
 <BR>
 
-https://drive.google.com/file/d/1H-Ytt8Arngxf-H6ijOYIT_PmLCspUfY8/view?usp=sharing
 
 
+Workflow do Primeiro Agente de IA
+<img width="1090" height="497" alt="image" src="https://github.com/user-attachments/assets/70458cda-60a0-4b21-bc7d-728d596fc648" />
+
+Faça download:
+<a href="https://drive.google.com/file/d/1IVlDOTqpDqZblVHz8Lo10xu7ojrc-LhL/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<BR>
