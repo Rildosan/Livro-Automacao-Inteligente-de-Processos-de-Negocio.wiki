@@ -13,12 +13,13 @@ Para consolidar o aprendizado, o capítulo traz um estudo de caso de melhoria co
 Processo: Reembolso de Pequenas Despesas
 <img width="873" height="370" alt="Reembolso de Despesas" src="https://github.com/user-attachments/assets/9b2dbf91-ff08-4709-887e-eb61908b9017" />
 Faça download:
-<a href="https://drive.google.com/file/d/1H8LiZK67bpZUwZ-aYMbVD6pBsGV07lBY/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<a href="https://drive.google.com/file/d/1yQOa1C6oqqhHvzbGDnfwJ5ald1fPAA2K/view?usp=sharing"> Diagrama de Processos de Negócio </a>
 <br>
 <br>
 <b>Workflow Solicitação de Reembolso de Pequenas Despesas</b>
 <img width="886" height="334" alt="image" src="https://github.com/user-attachments/assets/8b5486a2-9c93-4bf3-a5a7-efdfa38e4b1d" />
 <br>
 Faça download:
-<a href="https://drive.google.com/file/d/1yQOa1C6oqqhHvzbGDnfwJ5ald1fPAA2K/view?usp=sharing"> Workflow Solicitação de Reembolso de Pequenas Despesas </a>
+<a href="https://drive.google.com/file/d/1H8LiZK67bpZUwZ-aYMbVD6pBsGV07lBY/view?usp=sharing"> Workflow Solicitação de Reembolso de Pequenas Despesas </a>
 <br>
+<a href="https://drive.google.com/file/d/1H8LiZK67bpZUwZ-aYMbVD6pBsGV07lBY/view?usp=sharing"> Diagrama de Processos de Negócio </a>
