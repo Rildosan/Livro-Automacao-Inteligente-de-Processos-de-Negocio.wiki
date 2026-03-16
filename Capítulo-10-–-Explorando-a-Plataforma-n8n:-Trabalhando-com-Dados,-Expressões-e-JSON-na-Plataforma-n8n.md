@@ -2,3 +2,13 @@
 Capítulo 10 – Explorando a Plataforma n8n: Trabalhando com Dados, Expressões e JSON na Plataforma n8n</B>
 
 <B>Resumo</B>
+O capítulo 10 mostra como os dados são tratados na plataforma n8n e por que isso é fundamental para o sucesso de uma automação inteligente de processos de negócio. O texto explica que, em um workflow, os dados precisam ser armazenados, organizados, transformados e trocados entre diferentes etapas. Para isso, o capítulo apresenta três pilares principais: bancos de dados, expressões e JSON, mostrando como cada um deles contribui para tornar os fluxos mais confiáveis, dinâmicos e úteis para o negócio. 
+
+Na parte sobre bancos de dados, o capítulo classifica as principais opções usadas com n8n, destacando quando faz sentido utilizar SQL, NoSQL, bancos vetoriais e soluções low-code. A ideia central é que a escolha do banco de dados não deve ser apenas técnica, mas alinhada à necessidade do processo, ao volume de informações, ao nível de governança e à criticidade da operação. Em seguida, o texto explica o papel das expressões, que permitem usar e transformar dados de forma dinâmica dentro dos workflows, e apresenta o JSON como o formato padrão de troca de dados na plataforma, essencial para estruturar informações e integrar sistemas. 
+
+Para consolidar o aprendizado, o capítulo traz um estudo de caso de melhoria contínua voltado à automação de solicitações de reembolso de despesas. Esse exemplo mostra, de forma prática, como dados, expressões e JSON são aplicados em um workflow real, desde a entrada das informações até as validações, registros e respostas ao usuário. A conclusão reforça que dominar o tratamento de dados no n8n é indispensável para construir automações mais inteligentes, flexíveis e alinhadas às necessidades do negócio. 
+<br>
+<b>Processo de Negócio - Diagrama</b>
+Processo: Reembolso de Pequenas Despesas
+
+
