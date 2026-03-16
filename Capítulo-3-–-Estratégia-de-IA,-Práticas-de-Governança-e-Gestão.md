@@ -11,5 +11,5 @@ Em seguida, o capítulo trata da governança, destacando práticas como supervis
 <br>
 <b>Exemplo de Modelo de Definição de Estratégia de IA<b><br>
 <br>
-<img width="1155" height="716" alt="Exemplo de Modelo para definição da Estratégia para IA" src="https://github.com/user-attachments/assets/7ca5e68c-c22c-499b-b2f7-9be6101cb637" />
+<img width="1155" height="616" alt="Exemplo de Modelo para definição da Estratégia para IA" src="https://github.com/user-attachments/assets/7ca5e68c-c22c-499b-b2f7-9be6101cb637" />
 
