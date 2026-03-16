@@ -8,7 +8,7 @@ Na parte sobre bancos de dados, o capítulo classifica as principais opções us
 
 Para consolidar o aprendizado, o capítulo traz um estudo de caso de melhoria contínua voltado à automação de solicitações de reembolso de despesas. Esse exemplo mostra, de forma prática, como dados, expressões e JSON são aplicados em um workflow real, desde a entrada das informações até as validações, registros e respostas ao usuário. A conclusão reforça que dominar o tratamento de dados no n8n é indispensável para construir automações mais inteligentes, flexíveis e alinhadas às necessidades do negócio. 
 <br>
-<b>Processo de Negócio - Diagrama</b>
+<b>Processo de Negócio - Diagrama</b><br>
 Processo: Reembolso de Pequenas Despesas
 
 
