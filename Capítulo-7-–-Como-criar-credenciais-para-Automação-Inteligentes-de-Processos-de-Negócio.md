@@ -18,5 +18,5 @@ Na plataforma n8n, acontece algo semelhante. As credenciais armazenam informaç�
 
 Assim, da mesma forma que o Bilhete Único permite acessar o transporte somente após validação, as credenciais no n8n permitem acessar serviços e sistemas externos somente quando a autenticação e a autorização estão corretas.
 
-<img width="1857" height="435" alt="image" src="https://github.com/user-attachments/assets/caf8f06e-bab6-4a7a-93b2-7f3e456f5500" />
+<img width="1857" height="235" alt="image" src="https://github.com/user-attachments/assets/caf8f06e-bab6-4a7a-93b2-7f3e456f5500" />
 
