@@ -15,7 +15,6 @@ Opções:<br>
 Faça download:
 <a href="https://drive.google.com/file/d/1QnR-OjZqLzC1wrI7HF50fzXaP38W5vaD/view?usp=sharing">Arquivo: docker-compose.yml</a><br>
 <br>
-<br>
 4. Opção gratuita - n8n com Docker + PostgreSQL + Redis + WAHA: o pacote completo<br>
 Faça download:
 <a href="https://drive.google.com/file/d/14qVLqhMZPWbLYAyDdDPBZvJ_TD6Vaj0r/view?usp=sharing">Arquivo: docker-compose.yml</a><br>
