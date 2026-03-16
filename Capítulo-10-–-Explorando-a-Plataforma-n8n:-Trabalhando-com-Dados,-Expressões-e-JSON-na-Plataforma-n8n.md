@@ -10,6 +10,6 @@ Para consolidar o aprendizado, o capítulo traz um estudo de caso de melhoria co
 <br>
 <b>Processo de Negócio - Diagrama</b><br>
 Processo: Reembolso de Pequenas Despesas
-<img width="873" height="419" alt="Reembolso de Despesas" src="https://github.com/user-attachments/assets/9b2dbf91-ff08-4709-887e-eb61908b9017" />
+<img width="873" height="390" alt="Reembolso de Despesas" src="https://github.com/user-attachments/assets/9b2dbf91-ff08-4709-887e-eb61908b9017" />
 
 
