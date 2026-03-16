@@ -9,11 +9,11 @@ Ao longo do capítulo, o leitor aprende o passo a passo das instalações, inclu
 Na parte final, o capítulo destaca que, independentemente da forma escolhida, o importante é colocar a plataforma em funcionamento para iniciar o desenvolvimento de automações inteligentes de processos de negócio. A conclusão reforça que o leitor deve escolher a alternativa mais adequada ao seu momento e seguir evoluindo gradualmente, começando com uma instalação mais simples, se necessário, e avançando para configurações mais completas conforme suas necessidades aumentarem. 
 <br>
 <br>
-<b>Exemplos de Scripts de instalação e configuração da Plataforma n8n</b>
-Opções:
-3. Opção gratuita - Instalação da Plataforma n8n com Docker Desktop (computador local)
-Arquivo: docker-compose.yml
+<b>Exemplos de Scripts de instalação e configuração da Plataforma n8n</b><br>
+Opções:<br>
+3. Opção gratuita - Instalação da Plataforma n8n com Docker Desktop (computador local)<br>
+Arquivo: docker-compose.yml<br>
 <br>
 <br>
-4. Opção gratuita - n8n com Docker + PostgreSQL + Redis + WAHA: o pacote completo
-Arquivo: docker-compose.yml
+4. Opção gratuita - n8n com Docker + PostgreSQL + Redis + WAHA: o pacote completo<br>
+Arquivo: docker-compose.yml<br>
