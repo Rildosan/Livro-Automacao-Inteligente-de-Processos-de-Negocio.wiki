@@ -10,5 +10,7 @@ O capítulo também dedica atenção especial aos modos de execução da n8n, ex
 <br>
 <br>
 <img width="1280" height="520" alt="n8n in nutshell v3" src="https://github.com/user-attachments/assets/e59a1b87-b7e5-4263-a69d-f0a00a23fc98" />
-
-
+<br>
+Faça download:
+<a href="https://drive.google.com/file/d/1sANuKB2XjF9Xv-6Tm-39sW0mSMu6zmwG/view"> n8n in the nutshell (n8n em poucas palavras)</a><br>
+<br>
