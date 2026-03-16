@@ -12,8 +12,11 @@ Na parte final, o capítulo destaca que, independentemente da forma escolhida, o
 <b>Exemplos de Scripts de instalação e configuração da Plataforma n8n</b><br>
 Opções:<br>
 3. Opção gratuita - Instalação da Plataforma n8n com Docker Desktop (computador local)<br>
-Arquivo: docker-compose.yml<br>
+Faça download:
+<a href="https://drive.google.com/file/d/1QnR-OjZqLzC1wrI7HF50fzXaP38W5vaD/view?usp=sharing">Arquivo: docker-compose.yml</a><br>
 <br>
 <br>
 4. Opção gratuita - n8n com Docker + PostgreSQL + Redis + WAHA: o pacote completo<br>
-Arquivo: docker-compose.yml<br>
+Faça download:
+<a href="https://drive.google.com/file/d/14qVLqhMZPWbLYAyDdDPBZvJ_TD6Vaj0r/view?usp=sharing">Arquivo: docker-compose.yml</a><br>
+<br>
