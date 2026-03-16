@@ -9,6 +9,6 @@ Ao longo do capítulo, o leitor conhece os principais elementos técnicos da n8n
 O capítulo também dedica atenção especial aos modos de execução da n8n, explicando a diferença entre o modo regular e o modo fila. Com apoio da metáfora do pronto-socorro, o texto mostra como a fila organiza a espera e como os workers permitem execuções paralelas, tornando a plataforma mais escalável para lidar com altas demandas. Na conclusão, reforça-se que entender esses recursos técnicos é essencial para planejar e executar automações inteligentes de processos de negócio com mais segurança, eficiência e capacidade de crescimento. 
 <br>
 <br>
-<img width="1280" height="520" alt="n8n in nutshell v3" src="https://github.com/user-attachments/assets/e59a1b87-b7e5-4263-a69d-f0a00a23fc98" />
+<img width="1280" height="620" alt="n8n in nutshell v3" src="https://github.com/user-attachments/assets/e59a1b87-b7e5-4263-a69d-f0a00a23fc98" />
 
 
