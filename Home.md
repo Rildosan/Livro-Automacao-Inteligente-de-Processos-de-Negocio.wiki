@@ -15,6 +15,8 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 - Capítulo 4 - Plataformas de Automação<br>
 - Capítulo 5 – Instalação e configuração da Plataforma de Automação n8n<br>
 - Capítulo 6 – Primeiros passos na Plataforma de Automação n8n<br>
+
+- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-6-%E2%80%93-Primeiros-passos-na-Plataforma-de-Automa%C3%A7%C3%A3o-n8n">- Capítulo 6 – Primeiros passos na Plataforma de Automação n8n</a><br>
 <br>
 <B>Parte 3 - Automação Inteligente de Processos de Negócio: n8n, IA e Agentes</B><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-7-%E2%80%93-Como-criar-credenciais-para-Automa%C3%A7%C3%A3o-Inteligentes-de-Processos-de-Neg%C3%B3cio">Capítulo 7 – Explorando a plataforma n8n: Como criar credenciais para Automação Inteligentes de Processos de Negócio</a><br>
