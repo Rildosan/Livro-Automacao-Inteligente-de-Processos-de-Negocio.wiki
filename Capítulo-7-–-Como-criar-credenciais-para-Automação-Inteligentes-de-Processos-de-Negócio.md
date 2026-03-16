@@ -9,7 +9,7 @@ Ao longo do capítulo, o leitor aprende como criar e gerenciar credenciais na n8
 Na parte final, o capítulo chama atenção para cuidados importantes, como não compartilhar credenciais, armazená-las de forma segura e, quando necessário, usar HTTPS com proxy reverso para atender requisitos de segurança. A recomendação prática apresentada é usar um proxy reverso, como Caddy, principalmente em ambientes locais ou self-hosted. A conclusão reforça que dominar a criação e o gerenciamento de credenciais é essencial para viabilizar integrações seguras e ampliar o potencial da Automação Inteligente de Processos de Negócio com n8n.  
 <br>
 <br>
-<b>Exemplo de uso do conceito de credencial</b>
+<b>Exemplo de uso do conceito de credencial na vida</b><br>
 Em São Paulo, para usar ônibus, trens e metrô, utilizamos o Bilhete Único. Mas não basta apenas possuir o cartão físico: é necessário cadastrar informações pessoais, como nome e CPF, e, em alguns casos, dados adicionais, como vínculo com empresa, benefício de vale-transporte ou categoria de uso.
 
 Esse cadastro funciona como uma credencial. Ele registra e valida suas permissões de acesso. Quando você aproxima o cartão da catraca, o sistema verifica se aquela credencial é válida, reconhecida e autorizada. Somente depois dessa validação o acesso ao transporte é liberado.
