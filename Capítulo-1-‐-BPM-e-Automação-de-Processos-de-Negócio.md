@@ -13,8 +13,8 @@ Por fim, o texto reforça que nem todo processo deve ser automatizado imediatame
 <img width="749" height="477" alt="image" src="https://github.com/user-attachments/assets/8f424a4c-c178-4608-9f39-cf6999f6dd88" />
 <br>
 <b>Regras:</b>
-- Automação aplicada a um processo eficiente aumentará a eficiência<br>
-- Automação aplicada a um processo ineficiente aumentará a ineficiência<br>
+Automação aplicada a um processo eficiente aumentará a eficiência<br>
+Automação aplicada a um processo ineficiente aumentará a ineficiência<br>
 <br>
 <b>Princípios:</b><br>
 - Otimizar e automatizar.<br>
