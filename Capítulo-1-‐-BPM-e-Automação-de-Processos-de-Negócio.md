@@ -13,19 +13,24 @@ Por fim, o capítulo reforça que nem todo processo deve ser automatizado imedia
 <img width="749" height="477" alt="image" src="https://github.com/user-attachments/assets/8f424a4c-c178-4608-9f39-cf6999f6dd88" />
 <br>
 <br>
-<b>Lista de Regras e Princípios que podem ser aplicadas na Automação de Processos de Negócio</b><br>
-<b>Regras:</b><br>
-- Automação aplicada a um processo eficiente aumentará a eficiência<br>
-- Automação aplicada a um processo ineficiente aumentará a ineficiência<br>
-<br>
-<b>Princípios:</b><br>
-- Otimizar e automatizar.<br>
-- Seja simples, pense simples, aja com simplicidade.<br>
-- Pense grande, comece pequeno e evolua rápido.<br>
-- Mostre resultados, ganhos e benefícios alcançados.<br>
-- Priorização vem antes da ação.<br>
-- Manter a governança.<br>
-- Trabalhe de forma colaborativa.<br>
-- Visão Holística. <br>
-- Pensar e agir com um projeto.<br>
+<h2>Lista de Regras e Princípios que podem ser aplicadas na Automação de Processos de Negócio</h2>
+
+<b>Regras:</b>
+<ul>
+  <li>Automação aplicada a um processo eficiente aumentará a eficiência.</li>
+  <li>Automação aplicada a um processo ineficiente aumentará a ineficiência.</li>
+</ul>
+
+<b>Princípios:</b>
+<ul>
+  <li>Otimizar e automatizar.</li>
+  <li>Seja simples, pense simples, aja com simplicidade.</li>
+  <li>Pense grande, comece pequeno e evolua rápido.</li>
+  <li>Mostre resultados, ganhos e benefícios alcançados.</li>
+  <li>Priorização vem antes da ação.</li>
+  <li>Manter a governança.</li>
+  <li>Trabalhe de forma colaborativa.</li>
+  <li>Visão holística.</li>
+  <li>Pensar e agir como um projeto.</li>
+</ul>
 
