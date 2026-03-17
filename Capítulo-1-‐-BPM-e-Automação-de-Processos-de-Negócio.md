@@ -13,7 +13,7 @@ Por fim, o capítulo reforça que nem todo processo deve ser automatizado imedia
 <img width="749" height="477" alt="image" src="https://github.com/user-attachments/assets/8f424a4c-c178-4608-9f39-cf6999f6dd88" />
 <br>
 <br>
-<h2>Lista de Regras e Princípios que podem ser aplicadas na Automação de Processos de Negócio</h2>
+<b>Lista de Regras e Princípios que podem ser aplicadas na Automação de Processos de Negócio</b>
 
 <b>Regras:</b>
 <ul>
