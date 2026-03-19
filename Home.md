@@ -25,7 +25,7 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 <br>
 <B>Parte 4 - Praticando a Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B><br> 
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-11-%E2%80%93-Estudo-de-Caso%3A-Fazendo-a-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio/_edit"> Capítulo 11 – Estudo de Caso: Fazendo a Automação Inteligente de Processos de Negócio</a><br>
-- Capítulo 12 – Estudo de Caso: Monitorar e Medir o Desempenho da Automação Inteligente de Processos de Negócio Check-in<br>
+- Capítulo 12 – Estudo de Caso: Monitorar e Medir o Desempenho da Automação Inteligente de Processos de Negócio<br>
 - Capítulo 13 – Estudo de Caso: IA e Interação Humana (Human in the Loop)<br>
 <br>
 <B>Parte 5 – Aspectos Avançados na Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B> <br>
