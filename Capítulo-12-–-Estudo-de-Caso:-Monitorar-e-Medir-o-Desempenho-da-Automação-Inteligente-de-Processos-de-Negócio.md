@@ -16,6 +16,7 @@ Além disso, o capítulo reforça que a construção do dashboard envolve escolh
 Faça download:
 <a href="https://drive.google.com/file/d/14c31vd5O339VjYcGwgHABLV6qiwdHNT8/view"> Diagrama de Processos de Negócio </a>
 <br>
+<br>
 <b>Workflow Dashboard do Check-in On-line</b>
 <img width="890" height="413" alt="image" src="https://github.com/user-attachments/assets/f1c7afaf-c7a2-46bc-aed1-3710fff34943" /><br>
 Faça download:
