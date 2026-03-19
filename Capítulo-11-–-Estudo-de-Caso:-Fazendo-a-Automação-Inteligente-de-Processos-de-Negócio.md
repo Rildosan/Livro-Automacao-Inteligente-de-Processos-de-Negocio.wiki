@@ -12,8 +12,9 @@ O capítulo também reforça que automação inteligente não depende só de tec
 <br>
 <b>Processos de Negócio<b><br>
 Processo: Check-in<br>
-
-
+<img width="884" height="298" alt="image" src="https://github.com/user-attachments/assets/4861c023-db5b-46e3-a219-3a3743cb95b4" />
+Faça download:
+<a href="https://drive.google.com/file/d/1wHoCpcI64Gqkjd5ER9alPYQ1PJr9Kaqm/view"> Diagrama de Processos de Negócio </a>
 
 
 
