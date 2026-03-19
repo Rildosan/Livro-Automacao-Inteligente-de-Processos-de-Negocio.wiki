@@ -19,9 +19,8 @@ Faça download:
 <br>
 <b>Workflow Check-in<b></b><br>
 <img width="925" height="250" alt="image" src="https://github.com/user-attachments/assets/056e24b9-e42b-4225-86fa-d7ae597ef0b2" /><br>
-<br>
 Faça download:
 <a href="https://drive.google.com/file/d/1maawSlxDmJZ7oDC1-qAsArivMANu2K3-/view"> Workflow Check-in (Arquivo JSON) </a>
 <br>
-
+Após o download do arquivo, faça a importação do arquivo na Plataforma n8n, primeiro crie um novo workflow, e no menu a esquerda (3 pontos verticais) selecione a opção importação.
 
