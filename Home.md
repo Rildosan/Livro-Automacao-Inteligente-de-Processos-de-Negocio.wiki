@@ -26,11 +26,10 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 <B>Parte 4 - Praticando a Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B><br> 
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-11-%E2%80%93-Estudo-de-Caso%3A-Fazendo-a-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio/_edit"> Capítulo 11 – Estudo de Caso: Fazendo a Automação Inteligente de Processos de Negócio</a><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-12-%E2%80%93-Estudo-de-Caso:-Monitorar-e-Medir-o-Desempenho-da-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 12 – Estudo de Caso: Monitorar e Medir o Desempenho da Automação Inteligente de Processos de Negócio</a><br>
-- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-11-%E2%80%93-Estudo-de-Caso:-Fazendo-a-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 13 – Estudo de Caso: A Interação Humana na Automação Inteligente de Processos de Negócio.</a><br>
-
+- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-11-%E2%80%93-Estudo-de-Caso:-Fazendo-a-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 13 – Estudo de Caso: A Interação Humana na Automação Inteligente de Processos de Negócio</a><br>
 <br>
-<B>Parte 5 – Aspectos Avançados na Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</B> <br>
-- Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio <br>
+- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-14-%E2%80%90-Subprocesso-e-Reuso-na-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio</a><br>
+
 - Capítulo 15 – Governança e Segurança na Automação Inteligente de Processos de Negócio <br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-RAG">Capítulo 16 – RAG (Retrieval-Augmented Generation – Geração Aumentada por Recuperação) – Estudo de Caso </a> <br>
 - Capítulo 17 - MCP (Nodes para integração com MCP) <br>
