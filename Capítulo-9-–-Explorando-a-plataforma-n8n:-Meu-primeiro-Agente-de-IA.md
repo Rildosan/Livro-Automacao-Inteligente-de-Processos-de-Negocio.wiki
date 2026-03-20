@@ -7,7 +7,7 @@ Ao longo do capítulo, o leitor aprende a transformar esse processo em um workfl
 
 Na parte final, o capítulo reforça a importância da memória no funcionamento dos agentes de IA por meio de um teste simples, mostrando como o agente se comporta com e sem esse recurso. A conclusão destaca que, mesmo sendo um exemplo básico, o exercício permite ao leitor ganhar familiaridade com a plataforma, compreender a lógica de construção de agentes e perceber como eles podem servir de base para automatizar processos de negócio de forma mais inteligente, prática e orientada a valor. 
 <br>
-<b>Processo de Negócio - Diagrama</b>
+<b>Processo de Negócio - Diagrama</b><br>
 Processo: Chat - Primeiro Agente de IA
 <img width="886" height="570" alt="image" src="https://github.com/user-attachments/assets/60caec33-9dc8-4202-94da-5e8f60c0e8c7" />
 
