@@ -10,8 +10,7 @@ A construção da solução começa pelo planejamento do projeto, com levantamen
 O capítulo também reforça que automação inteligente não depende só de tecnologia, mas de método, análise e validação. Por isso, após construir a solução, são definidos cenários e casos de teste para garantir que o processo funcione corretamente em diferentes situações, como reserva inválida, cliente estrangeiro, idade inadequada ou falta de apartamento disponível. Ao final, o texto destaca como lições principais que a automação deve partir de um processo de negócio bem entendido, que os dados são fundamentais e que planejar, executar e validar é a base para uma automação bem-sucedida. 
 <br>
 <br>
-<b>Processos de Negócio</b><br>
-Processo: Check-in<br>
+<b>Processos de Negócio: Check-in On-line</b><br>
 <img width="884" height="298" alt="image" src="https://github.com/user-attachments/assets/4861c023-db5b-46e3-a219-3a3743cb95b4" /><br>
 Faça download:
 <a href="https://drive.google.com/file/d/1wHoCpcI64Gqkjd5ER9alPYQ1PJr9Kaqm/view"> Diagrama de Processos de Negócio </a>
