@@ -17,8 +17,11 @@ Faça download:
 <b>Workflow: Score de Crédito</b><br>
 <img width="858" height="336" alt="image" src="https://github.com/user-attachments/assets/d3227947-1b0a-46a0-b5b2-0efdddb5c9ec" /><br>
 Faça download:
-<a href="https://drive.google.com/file/d/1cesaLZ7X6Ma5Ou-4bs2ZYkDTcEHUxAJi/view?usp=sharing"> Diagrama de Processos de Negócio </a><br>
+<a href="https://drive.google.com/file/d/1cesaLZ7X6Ma5Ou-4bs2ZYkDTcEHUxAJi/view?usp=sharing"> Arquivo JSON do Workflow Score de Crédito </a><br>
 <br>
+<b>Subworkflow: Validar CPF</b><br>
+<img width="543" height="197" alt="image" src="https://github.com/user-attachments/assets/247997a1-786c-4b5e-a0ab-f34c2da5fef3" /><br>
 
-
-
+Faça download:
+<a href="https://drive.google.com/file/d/1QDaiHWU1U20mGasTJZGOR4OUr6Q6nsfN/view?usp=sharing"> Arquivo JSON do Subworkflow: Validar CPF </a><br>
+<br>
