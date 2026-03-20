@@ -2,9 +2,7 @@
 Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio</b><br>
 <br>
 <b>Resumo</b><br>
-Claro. Segue um resumo do capítulo com linguagem simples, mantendo a coesão, a essência e o tema principal do texto. 
-
-Este capítulo mostra como o uso de subprocessos e reuso pode tornar a automação inteligente de processos mais simples, organizada e eficiente. A ideia central é que partes de um processo podem ser separadas em subworkflows, permitindo melhor visualização do fluxo e, principalmente, reaproveitamento de lógicas já construídas. O texto faz uma ligação entre a BPMN e a plataforma n8n, mostrando que o subprocesso embutido se aproxima do subworkflow interno, enquanto o subprocesso reutilizável se aproxima do subworkflow externo. Com isso, o capítulo destaca que o reuso gera ganhos de tempo, redução de custos, padronização, facilidade de manutenção, escalabilidade e maior qualidade nas automações. 
+O capítulo 14 mostra como o uso de subprocessos e reuso pode tornar a automação inteligente de processos mais simples, organizada e eficiente. A ideia central é que partes de um processo podem ser separadas em subworkflows, permitindo melhor visualização do fluxo e, principalmente, reaproveitamento de lógicas já construídas. O texto faz uma ligação entre a BPMN e a plataforma n8n, mostrando que o subprocesso embutido se aproxima do subworkflow interno, enquanto o subprocesso reutilizável se aproxima do subworkflow externo. Com isso, o capítulo destaca que o reuso gera ganhos de tempo, redução de custos, padronização, facilidade de manutenção, escalabilidade e maior qualidade nas automações. 
 
 Para demonstrar isso na prática, o capítulo apresenta um estudo de caso sobre a consulta de score de crédito a partir do CPF do solicitante. O problema de negócio era reduzir a fricção no processo de solicitação de crédito, permitindo que a pessoa soubesse antes se atendia aos critérios mínimos. Para isso, foi planejada uma automação com definição dos dados necessários, regras de negócio, interface com o usuário e classificação do score de crédito. A solução utiliza uma interface em formato de chat, uma tabela de dados para armazenar CPF e score, um subworkflow externo para validar o CPF e um subworkflow interno para obter o score. Depois disso, um agente de IA analisa o risco de crédito e devolve ao usuário uma resposta curta, humanizada e orientativa, de acordo com as regras definidas. 
 
@@ -14,7 +12,12 @@ O capítulo também mostra que a automação foi construída seguindo o ciclo PD
 <b>Processo de Negócio: Score de Crédito</b><br>
 <img width="880" height="306" alt="image" src="https://github.com/user-attachments/assets/f9ad2e82-a037-4d8e-a10a-bb1faff688b7" /><br>
 Faça download:
-<a href="https://drive.google.com/file/d/1MjnUbS7tkMs1H5qHic7LDjtyaWok8_mr/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<a href="https://drive.google.com/file/d/1MjnUbS7tkMs1H5qHic7LDjtyaWok8_mr/view?usp=sharing"> Diagrama de Processos de Negócio </a><br>
+<br>
+<b>Workflow: Score de Crédito</b><br>
+<img width="858" height="336" alt="image" src="https://github.com/user-attachments/assets/d3227947-1b0a-46a0-b5b2-0efdddb5c9ec" /><br>
+Faça download:
+<a href="https://drive.google.com/file/d/1cesaLZ7X6Ma5Ou-4bs2ZYkDTcEHUxAJi/view?usp=sharing"> Diagrama de Processos de Negócio </a><br>
 <br>
 
 
