@@ -19,5 +19,5 @@ Faça download:
 <img width="690" height="288" alt="image" src="https://github.com/user-attachments/assets/70458cda-60a0-4b21-bc7d-728d596fc648" />
 
 Faça download:
-<a href="https://drive.google.com/file/d/1IVlDOTqpDqZblVHz8Lo10xu7ojrc-LhL/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<a href="https://drive.google.com/file/d/1IVlDOTqpDqZblVHz8Lo10xu7ojrc-LhL/view?usp=sharing"> Arquivo JSON do Workflow do Primeiro Agente de IA</a>
 <BR>
