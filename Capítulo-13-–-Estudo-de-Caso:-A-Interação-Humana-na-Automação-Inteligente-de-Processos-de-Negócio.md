@@ -16,5 +16,16 @@ Processo: Gestão de Informação Documentada (ISO 9001:2015)
 Faça download:
 <a href="https://drive.google.com/file/d/1_B1IMeBPAiaUg9ffSLRZ2GpSi6qdfOCY/view?usp=sharing"> Diagrama de Processos de Negócio </a>
 <BR>
+<br>
+<br>
+<b>Exemplo de Prompt para criação da Interface do Usuário</b>
+<img width="886" height="763" alt="image" src="https://github.com/user-attachments/assets/3d468249-7ce3-414d-b367-4b9c7982ae0e" /> <br<
+Faça download:
+<a href="https://drive.google.com/file/d/1v1GeY-BX3imuZcLkkZkDowCDh9t5oflW/view?usp=sharingg"> Prompt para criação da Interface do Usuário </a>
+<BR>
+<br>
+
+
+<b>Workflow Gestão de Informação Documentada (ISO 9001:2015)</b><br>
 
 
