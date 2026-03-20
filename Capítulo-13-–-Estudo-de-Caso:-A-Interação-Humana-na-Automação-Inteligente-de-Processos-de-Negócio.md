@@ -10,5 +10,11 @@ Na parte prática, o capítulo apresenta o projeto de automação do processo de
 
 Por fim, o capítulo mostra que a automação precisa ser testada e validada em diferentes cenários, incluindo fluxo normal, retrabalho automático quando a revisão não atinge a qualidade esperada, ausência de aprovador e rejeição do documento. As lições aprendidas reforçam que os resultados dependem do modelo de IA utilizado, da qualidade dos prompts e da prática contínua de experimentar, medir e ajustar. A conclusão do estudo é que a automação inteligente com interação humana pode trazer ganhos reais de tempo, esforço e custo, ao mesmo tempo em que mantém conformidade com a ISO 9001:2015 e preserva a responsabilidade humana onde ela é indispensável. 
 
+<b>Processo de Negócio - Diagrama</b>
+Processo: Gestão de Informação Documentada (ISO 9001:2015)
+<img width="886" height="543" alt="image" src="https://github.com/user-attachments/assets/713afd5d-c1af-4b7c-b3a0-3d33b3e65003" /><br>
+Faça download:
+<a href="https://drive.google.com/file/d/1_B1IMeBPAiaUg9ffSLRZ2GpSi6qdfOCY/view?usp=sharing"> Diagrama de Processos de Negócio </a>
+<BR>
 
 
