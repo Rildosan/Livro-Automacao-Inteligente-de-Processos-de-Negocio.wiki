@@ -1,5 +1,5 @@
 <b>Parte 4 – Praticando a Automação Inteligente de Processos de Negócio com n8n, IA e Agentes<br>
-Capítulo 13 – Estudo de Caso: A Interação Humana na Automação Inteligente de Processos de Negócio.</b>
+Capítulo 13 – Estudo de Caso: A Interação Humana na Automação Inteligente de Processos de Negócio.</b><br>
 <br>
 <b>Resumo</b><br>
 O capítulo 13 mostra como incluir a interação humana na automação inteligente de processos de negócio, usando o conceito de Human-In-The-Loop (HITL). A ideia central é que nem todo processo deve ser totalmente automatizado. Em algumas situações, a participação humana continua sendo necessária para aprovar, autorizar, revisar ou assumir responsabilidade por decisões importantes. O estudo de caso apresentado aplica esse conceito à Gestão da Informação Documentada da ISO 9001:2015, mostrando que é possível usar IA e agentes para automatizar várias etapas do processo, desde que exista controle, rastreabilidade, governança e definição clara de responsabilidades. 
