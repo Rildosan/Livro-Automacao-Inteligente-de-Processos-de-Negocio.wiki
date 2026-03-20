@@ -15,17 +15,17 @@ Processo: Gestão de Informação Documentada (ISO 9001:2015)
 <img width="886" height="543" alt="image" src="https://github.com/user-attachments/assets/713afd5d-c1af-4b7c-b3a0-3d33b3e65003" /><br>
 Faça download:
 <a href="https://drive.google.com/file/d/1_B1IMeBPAiaUg9ffSLRZ2GpSi6qdfOCY/view?usp=sharing"> Diagrama de Processos de Negócio </a>
-<BR>
 <br>
 <br>
 <b>Exemplo de Prompt para criação da Interface do Usuário</b>
-<img width="886" height="763" alt="image" src="https://github.com/user-attachments/assets/3d468249-7ce3-414d-b367-4b9c7982ae0e" /> <br<
+<img width="886" height="763" alt="image" src="https://github.com/user-attachments/assets/3d468249-7ce3-414d-b367-4b9c7982ae0e" /> <br>
 Faça download:
 <a href="https://drive.google.com/file/d/1v1GeY-BX3imuZcLkkZkDowCDh9t5oflW/view?usp=sharingg"> Prompt para criação da Interface do Usuário </a>
-<BR>
 <br>
-
-
+<br>
 <b>Workflow Gestão de Informação Documentada (ISO 9001:2015)</b><br>
-
+<img width="942" height="170" alt="image" src="https://github.com/user-attachments/assets/ba63561a-5f54-4e37-adce-1ae6ebc5c326" /> <br>
+Faça download:
+<a href="https://drive.google.com/file/d/1P9kZbyT1X-lEtKsqbqOxAv1qNe4eVda1/view"> Arquivo JSON do Workflow Gestão de Informação Documentada  </a>
+<br>
 
