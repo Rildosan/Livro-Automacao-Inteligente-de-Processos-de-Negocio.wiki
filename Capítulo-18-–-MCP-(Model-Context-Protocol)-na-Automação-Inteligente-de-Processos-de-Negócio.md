@@ -38,6 +38,7 @@ Faça download:
 <br>
 <b>Exemplo de uso da tool Call n8n Workflow Tool</b><br>
 <b>Workflow Cadastro de Clientes </b><br>
-<img width="888" height="404" alt="image" src="https://github.com/user-attachments/assets/1dc91c81-4521-4c37-8a17-fd9a28980fe4" />
-
-
+<img width="888" height="404" alt="image" src="https://github.com/user-attachments/assets/1dc91c81-4521-4c37-8a17-fd9a28980fe4" /><br>
+Faça download:
+<a href="https://drive.google.com/file/d/1DBxwnh8M7DjFFN6iHRfHOAn77Gee6ji1/view?usp=sharing">Arquivo JSON do Workflow Atendimento de Solicitações - Versão 2</a><br>
+<br>
