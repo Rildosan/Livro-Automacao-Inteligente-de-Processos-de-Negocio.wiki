@@ -15,6 +15,8 @@ O capítulo também mostra que, além do MCP, outra forma de reduzir a complexid
 Faça download:
 <a href="https://drive.google.com/file/d/12Hfcry_peK1gIV9b0F20hGHTyDqFxVpx/view?usp=drive_link">Arquivo JSON do Workflow Atendimento de Solicitações (MCP Exemplo - 1)</a><br>
 <br>
+<b>Primera Etapa - Primeira Versão</b><br>
+<br>
 <b>Workflow Atendimento de Solicitações - TO-BE</b><br>
 <img width="888" height="341" alt="image" src="https://github.com/user-attachments/assets/a14ad638-2623-429f-a2a9-ab314f2ce143" />
 Faça download:
@@ -25,4 +27,8 @@ Faça download:
 Faça download:
 <a href="https://drive.google.com/file/d/1l7KqPmPUQGcVgPg7fA12h-tPz60Ci60M/view?usp=drive_link">Arquivo JSON do Workflow MCP Server - TO-BE (MCP Server Exemplo 2)</a><br>
 <br>
+<b>Segunda Etapa - Segunda Versão</b><br>
+<br>
+<b>Workflow Atendimento de Solicitações v2</b><br>
+<img width="888" height="279" alt="image" src="https://github.com/user-attachments/assets/0548d9c4-e1e4-4fed-9f3e-52e93f4eabd3" />
 
