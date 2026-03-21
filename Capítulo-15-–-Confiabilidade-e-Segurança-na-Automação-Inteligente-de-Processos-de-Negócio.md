@@ -12,7 +12,7 @@ Ao final, o capítulo reforça que confiabilidade e segurança são fundamentos 
 <img width="890" height="384" alt="image" src="https://github.com/user-attachments/assets/53d0f90e-1299-4f0f-aa60-00abd3503a2a" />
 <br>
 Faça download:
-<a href="https://drive.google.com/file/d/1xKC_om4GqIvvp9aGm8-wsEWJf70u5HE4/view?usp=sharing"> Arquivo JSON do Workflow Usando Guardrails </a><br>
+<a href="https://drive.google.com/file/d/1eGS_HEzpLNrQvAXrt_fEe_vuMr_MVLBe/view?usp=sharing"> Arquivo JSON do Workflow Usando Guardrails </a><br>
 <br>
 <br>
 <b>Workflow Usando Guardrails</b><br>
