@@ -20,5 +20,5 @@ Faça download:
 Faça download:
 <a href="https://drive.google.com/file/d/1KbLbl4Ab90JW0h_AlpwLIRGGuWob8_jc/view?usp=sharingk">Arquivo JSON do Workflow Atendimento de Solicitações - TO-BE (MCP Exemplo - 2)</a><br>
 <br>
+<img width="888" height="421" alt="image" src="https://github.com/user-attachments/assets/20887883-ddfd-4c97-87aa-217c3fbcf8e5" />
 
-https://drive.google.com/file/d/1KbLbl4Ab90JW0h_AlpwLIRGGuWob8_jc/view?usp=sharing
