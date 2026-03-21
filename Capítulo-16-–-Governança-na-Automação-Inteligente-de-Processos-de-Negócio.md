@@ -1,5 +1,5 @@
 <b>Parte 5 – Aspectos Avançados na Automação Inteligente de Processos de Negócio com n8n, IA e Agentes<br>
-Capítulo 16 – Governança na Automação Inteligente de Processos de Negócio<b><br>
+Capítulo 16 – Governança na Automação Inteligente de Processos de Negócio</b><br>
 <br>
 <b>Resumo</b><br>
 O capítulo 16 mostra que, na automação inteligente de processos de negócio, não basta que o workflow funcione bem, seja confiável e seguro. Ele também precisa ser governado. A governança é apresentada como o conjunto de princípios, regras, políticas e práticas que orientam como as automações devem ser planejadas, executadas, controladas e acompanhadas, para que gerem valor de forma responsável e alinhada às necessidades da organização. 
