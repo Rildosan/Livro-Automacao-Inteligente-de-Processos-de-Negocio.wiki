@@ -10,4 +10,9 @@ Ao final, o capítulo reforça que confiabilidade e segurança são fundamentos 
 <br>
 <b>Workflow Usando Guardrails</b><br>
 <img width="890" height="384" alt="image" src="https://github.com/user-attachments/assets/53d0f90e-1299-4f0f-aa60-00abd3503a2a" />
+<br>
+<br>
+<b>Workflow Usando Guardrails</b><br>
+<img width="865" height="228" alt="image" src="https://github.com/user-attachments/assets/696d4421-16a1-4f67-837f-22f44db228ff" />
+
 
