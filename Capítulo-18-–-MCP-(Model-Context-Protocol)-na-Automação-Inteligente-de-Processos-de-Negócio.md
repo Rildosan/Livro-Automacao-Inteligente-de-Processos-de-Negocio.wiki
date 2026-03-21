@@ -10,10 +10,15 @@ Na parte prática, o estudo de caso trata de um problema comum em sistemas ERP: 
 
 O capítulo também mostra que, além do MCP, outra forma de reduzir a complexidade é usar subworkflows com o node Call n8n Workflow Tool. Essa abordagem é útil quando uma tarefa exige processamento adicional, transformação de dados ou execução de etapas intermediárias antes da resposta final. Ao final, a principal conclusão do texto é que o MCP e o reuso de subworkflows ajudam a construir automações mais modulares, organizadas e sustentáveis. Assim, o capítulo encerra destacando que reduzir a complexidade técnica não é apenas uma questão de arquitetura, mas uma forma de gerar mais valor para as pessoas por meio de automações mais eficientes, compreensíveis e fáceis de evoluir. <br>
 <br>
-<b>Workflow Atendimento de Solicitações (AS-IS)</b><br>
+<b>Workflow Atendimento de Solicitações - AS-IS</b><br>
 <img width="888" height="351" alt="image" src="https://github.com/user-attachments/assets/36da2994-b3bb-4604-9d8c-946dff96d271" /><br>
 Faça download:
 <a href="https://drive.google.com/file/d/12Hfcry_peK1gIV9b0F20hGHTyDqFxVpx/view?usp=drive_link">Arquivo JSON do Workflow Atendimento de Solicitações (MCP Exemplo - 1)</a><br>
 <br>
-<b>Workflow Atendimento de Solicitações (TO-BE)</b><br>
+<b>Workflow Atendimento de Solicitações - TO-BE</b><br>
 <img width="888" height="341" alt="image" src="https://github.com/user-attachments/assets/a14ad638-2623-429f-a2a9-ab314f2ce143" />
+Faça download:
+<a href="https://drive.google.com/file/d/1KbLbl4Ab90JW0h_AlpwLIRGGuWob8_jc/view?usp=sharingk">Arquivo JSON do Workflow Atendimento de Solicitações - TO-BE (MCP Exemplo - 2)</a><br>
+<br>
+
+https://drive.google.com/file/d/1KbLbl4Ab90JW0h_AlpwLIRGGuWob8_jc/view?usp=sharing
