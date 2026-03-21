@@ -12,3 +12,9 @@ Ao final, o capítulo conclui que a governança é um pilar essencial da automa�
 <br>
 <b>Workflow: Proteção de Dados Sensíveis</b><br>
 <img width="887" height="293" alt="image" src="https://github.com/user-attachments/assets/1bbf7acb-8e61-44a2-864f-e9aea1db9f42" /><br>
+
+<br>
+<b>Workflow: Relatório de Auditoria de Workflows/b><br>
+<img width="888" height="268" alt="image" src="https://github.com/user-attachments/assets/1d1f09d0-e660-4238-b132-68369a75377a" />
+
+
