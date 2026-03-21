@@ -12,4 +12,5 @@ Na parte de transparência, o capítulo explica que a organização deve ser cap
 
 Ao final, o capítulo conclui que a governança é um pilar essencial da automação inteligente. Ela ajuda a garantir conformidade, clareza de papéis, responsabilidade, rastreabilidade e melhor controle sobre os workflows. A principal mensagem é que automações inteligentes precisam ser úteis, confiáveis, seguras e também governadas, para que possam ser sustentáveis, auditáveis e realmente gerar valor para o negócio. <br>
 <br>
-<b>Workflow: </b><br>
+<b>Workflow: </b><br><br>
+<img width="887" height="293" alt="image" src="https://github.com/user-attachments/assets/1bbf7acb-8e61-44a2-864f-e9aea1db9f42" /><br>
