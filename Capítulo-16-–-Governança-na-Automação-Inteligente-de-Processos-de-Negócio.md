@@ -2,9 +2,7 @@
 Capítulo 16 – Governança na Automação Inteligente de Processos de Negócio<b><br>
 <br>
 <b>Resumo</b><br>
-Claro. Segue um resumo do capítulo com linguagem simples, mantendo a coesão, a essência e o tema principal do texto. 
-
-Este capítulo mostra que, na automação inteligente de processos de negócio, não basta que o workflow funcione bem, seja confiável e seguro. Ele também precisa ser governado. A governança é apresentada como o conjunto de princípios, regras, políticas e práticas que orientam como as automações devem ser planejadas, executadas, controladas e acompanhadas, para que gerem valor de forma responsável e alinhada às necessidades da organização. 
+O capítulo 16 mostra que, na automação inteligente de processos de negócio, não basta que o workflow funcione bem, seja confiável e seguro. Ele também precisa ser governado. A governança é apresentada como o conjunto de princípios, regras, políticas e práticas que orientam como as automações devem ser planejadas, executadas, controladas e acompanhadas, para que gerem valor de forma responsável e alinhada às necessidades da organização. 
 
 O texto trabalha três pontos principais de governança: conformidade legal, accountability e transparência. Na conformidade legal, o capítulo mostra como proteger dados sensíveis, por exemplo com apoio do node Guardrails, que ajuda a identificar e tratar informações pessoais para atender exigências como a LGPD. Em accountability, o texto reforça que a responsabilidade pelos resultados do processo automatizado continua com o Dono do Processo. A tecnologia executa, mas não assume responsabilidade. Mesmo com IA e automação, a autoridade e a prestação de contas permanecem humanas e organizacionais. 
 
