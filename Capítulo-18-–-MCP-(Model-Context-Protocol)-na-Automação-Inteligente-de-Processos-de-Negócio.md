@@ -8,4 +8,12 @@ O texto explica que o MCP adota uma arquitetura cliente-servidor. De um lado, o 
 
 Na parte prática, o estudo de caso trata de um problema comum em sistemas ERP: usuários enviam solicitações, mas muitas vezes não recebem resposta adequada, gerando insatisfação com as áreas de tecnologia e produto. Para melhorar essa experiência, foi criada uma automação com dois canais de entrada, chat e e-mail, capazes de receber mensagens sobre bugs, incidentes, requisições de serviço e sugestões de novas funcionalidades. O agente de IA classifica cada solicitação e, conforme o tipo identificado, aciona os serviços corretos, como Jira, Notion, Gmail e Google Calendar. Em um primeiro momento, esses serviços estavam diretamente acoplados ao workflow principal. Depois, com o uso do MCP, eles passaram a ser encapsulados em um MCP Server, deixando o workflow cliente mais limpo, simples e fácil de gerenciar. 
 
-O capítulo também mostra que, além do MCP, outra forma de reduzir a complexidade é usar subworkflows com o node Call n8n Workflow Tool. Essa abordagem é útil quando uma tarefa exige processamento adicional, transformação de dados ou execução de etapas intermediárias antes da resposta final. Ao final, a principal conclusão do texto é que o MCP e o reuso de subworkflows ajudam a construir automações mais modulares, organizadas e sustentáveis. Assim, o capítulo encerra destacando que reduzir a complexidade técnica não é apenas uma questão de arquitetura, mas uma forma de gerar mais valor para as pessoas por meio de automações mais eficientes, compreensíveis e fáceis de evoluir. 
+O capítulo também mostra que, além do MCP, outra forma de reduzir a complexidade é usar subworkflows com o node Call n8n Workflow Tool. Essa abordagem é útil quando uma tarefa exige processamento adicional, transformação de dados ou execução de etapas intermediárias antes da resposta final. Ao final, a principal conclusão do texto é que o MCP e o reuso de subworkflows ajudam a construir automações mais modulares, organizadas e sustentáveis. Assim, o capítulo encerra destacando que reduzir a complexidade técnica não é apenas uma questão de arquitetura, mas uma forma de gerar mais valor para as pessoas por meio de automações mais eficientes, compreensíveis e fáceis de evoluir. <br>
+<br>
+<b>Workflow Atendimento de Solicitações</b><br>
+<img width="888" height="351" alt="image" src="https://github.com/user-attachments/assets/36da2994-b3bb-4604-9d8c-946dff96d271" />
+Faça download:
+<a href="MCP Exemplo - 1"> Arquivo JSON do Workflow Atendimento de Solicitações (MCP Exemplo - 1</a><br>
+<br>
+
+
