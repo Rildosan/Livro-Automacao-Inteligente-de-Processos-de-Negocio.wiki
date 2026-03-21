@@ -1,5 +1,5 @@
 <b>Capítulo 7 – Como criar credenciais para Automação Inteligentes de Processos de Negócio <br>
-Parte 3 - Automação Inteligente de Processos de Negócio: n8n, IA e Agente</b>
+Parte 3 - Automação Inteligente de Processos de Negócio com IA e Agente</b>
 
 <b>Resumo:</b>
 O capítulo 7 explica a importância das credenciais na plataforma n8n para conectar workflows a serviços, aplicativos e sistemas externos de forma segura. O texto mostra que um workflow não funciona de maneira isolada: para automatizar processos de negócio, ele precisa se integrar com outras soluções por meio de APIs e credenciais, como chaves de API, OAuth2, usuário e senha. O capítulo também destaca que essas credenciais funcionam como pontes seguras, permitindo que a automação seja mais robusta, eficiente e alinhada às práticas de segurança e governança.  
