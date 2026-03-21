@@ -18,7 +18,7 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 <br>
 <B>Parte 3 - Automação Inteligente de Processos de Negócio com IA e Agentes</B><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-7-%E2%80%93-Como-criar-credenciais-para-Automa%C3%A7%C3%A3o-Inteligentes-de-Processos-de-Neg%C3%B3cio">Capítulo 7 – Explorando a plataforma n8n: Como criar credenciais para Automação Inteligentes de Processos de Negócio</a><br>
-- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-8-%E2%80%93-Traduzindo-BPMN-para-Workflow-no-n8n">Capítulo 8 - Traduzindo BPMN para Workflows de Automação Inteligente de Processos de Negócio </a><br>
+- <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-8-%E2%80%90-Traduzindo-BPMN-para-Workflows-de-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio">Capítulo 8 - Traduzindo BPMN para Workflows de Automação Inteligente de Processos de Negócio </a><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-9-%E2%80%93-Explorando-a-plataforma-n8n:-Meu-primeiro-Agente-de-IA">Capítulo 9  – Explorando a plataforma n8n: Meu primeiro Agente de IA</a><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-10-%E2%80%93-Explorando-a-Plataforma-n8n:-Trabalhando-com-Dados,-Express%C3%B5es-e-JSON-na-Plataforma-n8n"> Capítulo 10 - Explorando a Plataforma n8n Trabalhando com Dados, Expressões e JSON</a><br>
 <br>
