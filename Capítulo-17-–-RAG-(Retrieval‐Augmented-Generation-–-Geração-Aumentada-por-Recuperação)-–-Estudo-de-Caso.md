@@ -69,12 +69,11 @@ $$;</I><BR>
 <BR>
 
 ## **Workflow no n8n**
-<img width="1129" height="538" alt="image" src="https://github.com/user-attachments/assets/8481040a-5452-4404-861a-bfe241c408b0" />
+<img width="1129" height="438" alt="image" src="https://github.com/user-attachments/assets/8481040a-5452-4404-861a-bfe241c408b0" />
 
-
-**Arquivo JSON contendo o código do Workflow Exemplo de RAG **
-- [text]Download RAG (url) https://drive.google.com/file/d/1wzDn1MYMpscxVDJdRHdMjbVnRO05icvc/view?usp=drive_link
-
+Faça download:
+<a href="https://drive.google.com/file/d/1wzDn1MYMpscxVDJdRHdMjbVnRO05icvc/view?usp=drive_linkg">Arquivo JSON do Workflow Exemplo de RAG</a><br>
+<br>
 
 
 
