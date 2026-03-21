@@ -15,8 +15,7 @@ Ao final, o capítulo conclui que a governança é um pilar essencial da automa�
 Faça download:
 <a href="https://drive.google.com/file/d/1nSuzwmZwfMiLDonAY4gs1MNkj14SEQAl/view?usp=sharing"> Arquivo JSON do Workflow Proteção de Dados Sensíveis </a><br>
 <br>
-<br>
-<b>Workflow: Relatório de Auditoria de Workflows/b><br>
+<b>Workflow: Relatório de Auditoria de Workflows</b><br>
 <img width="888" height="268" alt="image" src="https://github.com/user-attachments/assets/1d1f09d0-e660-4238-b132-68369a75377a" /><br>
 Faça download:
 <a href="https://drive.google.com/file/d/1w9wczjMajdiVeggd9gU6if6klcCfrcxT/view?usp=sharing"> Arquivo JSON do Workflow Relatório de Auditoria de Workflows </a><br>
