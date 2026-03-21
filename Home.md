@@ -30,10 +30,7 @@ para a Plataforma n8n do livro. Todo o conteúdo está organizado por por capít
 <b>Parte 5 – Aspectos Avançados na Automação Inteligente de Processos de Negócio com n8n, IA e Agentes</b><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-14-%E2%80%90-Subprocesso-e-Reuso-na-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 14 - Subprocesso e Reuso na Automação Inteligente de Processos de Negócio</a><br>
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-15-%E2%80%93-Confiabilidade,-Seguran%C3%A7a-e-Governan%C3%A7a-na-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 15 – Confiabilidade e Segurança na Automação Inteligente de Processos de Negócio</a><br>
-
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-15-%E2%80%93-Confiabilidade,-Seguran%C3%A7a-e-Governan%C3%A7a-na-Automa%C3%A7%C3%A3o-Inteligente-de-Processos-de-Neg%C3%B3cio"> Capítulo 16 – Governança na Automação Inteligente de Processos de Negócio</a><br>
-
-
 - <a href="https://github.com/Rildosan/Livro-Automacao-Inteligente-de-Processos-de-Negocio/wiki/Cap%C3%ADtulo-RAG">Capítulo 17 – RAG (Retrieval-Augmented Generation – Geração Aumentada por Recuperação) – Estudo de Caso </a><br>
 - Capítulo 18 - MCP (Nodes para integração com MCP) <br>
 
