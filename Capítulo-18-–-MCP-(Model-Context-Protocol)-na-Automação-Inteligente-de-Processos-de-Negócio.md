@@ -30,6 +30,9 @@ Faça download:
 <br>
 <b>Segunda Etapa - Segunda Versão</b><br>
 <br>
-<b>Workflow Atendimento de Solicitações v2</b><br>
-<img width="888" height="279" alt="image" src="https://github.com/user-attachments/assets/0548d9c4-e1e4-4fed-9f3e-52e93f4eabd3" />
+<b>Workflow Atendimento de Solicitações Versão 2</b><br>
+<img width="888" height="279" alt="image" src="https://github.com/user-attachments/assets/0548d9c4-e1e4-4fed-9f3e-52e93f4eabd3" /><br>
+Faça download:
+<a href="https://drive.google.com/file/d/1Gy3yqhKynTUPRczttbuCTpMtYQd0l0k9/view?usp=sharing">Arquivo JSON do Workflow Atendimento de Solicitações - Versão 2</a><br>
+<br>
 
