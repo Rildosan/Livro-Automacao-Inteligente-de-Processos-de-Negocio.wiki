@@ -1,4 +1,4 @@
-## Bem vindo a wiki do Livro Automação Inteligente de Processos de Negócio.
+## Wiki do Livro Automação Inteligente de Processos de Negócio com n8n, IA e Agentes.
 <br>
 <br>
 <img width="988" height="1143" alt="image" src="https://github.com/user-attachments/assets/8c209df3-2c1e-475c-aff1-70563ca4b23d" /><br>
