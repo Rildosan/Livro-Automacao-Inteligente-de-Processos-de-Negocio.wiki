@@ -1,4 +1,10 @@
 ## Wiki do Livro Automação Inteligente de Processos de Negócio com n8n, IA e Agentes.
+Livro
+Automação Inteligente de Processos de Negócio com n8n, IA e Agentes
+Guia prático para transformar sua estratégia de BPM em resultados
+Autor: Rildo Santos @rildosan
+ISBN: 978-65-02-00997-0
+Primeira edição - Março/2026
 <br>
 <br>
 <img width="988" height="1143" alt="image" src="https://github.com/user-attachments/assets/8c209df3-2c1e-475c-aff1-70563ca4b23d" /><br>
