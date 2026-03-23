@@ -1,4 +1,4 @@
-<b>Livro:
+<b>Livro:<br>
 Automação Inteligente de Processos de Negócio com n8n, IA e Agentes<br>
 Guia prático para transformar sua estratégia de BPM em resultados<br>
 Autor: Rildo Santos @rildosan<br>
